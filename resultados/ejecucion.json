@@ -1,0 +1,1131 @@
+{
+  "fecha": "2026-12-14 21:19",
+  "facturas": 30,
+  "campos_correctos": 240,
+  "campos_totales": 240,
+  "decisiones_correctas": 30,
+  "aprobadas": 21,
+  "a_revision": 9,
+  "aprobadas_indebidamente": 0,
+  "tokens": 87063,
+  "segundos": 17.6,
+  "filas": [
+    {
+      "archivo": "factura_01.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Papelería Técnica Norte S.A.",
+        "cif_proveedor": "A22222227",
+        "numero_factura": "FV1007",
+        "fecha": "2026-12-13",
+        "pedido": "PO-26-4001",
+        "lineas": [
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 5,
+            "precio_unitario": 1.9
+          },
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 5,
+            "precio_unitario": 58.0
+          }
+        ],
+        "base": 299.5,
+        "iva": 62.89,
+        "total": 362.39,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_02.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Hidráulica Guadarrama S.L.",
+        "cif_proveedor": "B33333336",
+        "numero_factura": "2026-1014",
+        "fecha": "2026-12-12",
+        "pedido": "PO-26-4002",
+        "lineas": [
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 5,
+            "precio_unitario": 4.2
+          },
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 10,
+            "precio_unitario": 64
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 5,
+            "precio_unitario": 11
+          }
+        ],
+        "base": 716,
+        "iva": 150.36,
+        "total": 866.36,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_03.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Logística Henares S.L.",
+        "cif_proveedor": "B44444445",
+        "numero_factura": "A1021",
+        "fecha": "2026-12-11",
+        "pedido": "PO-26-4003",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 40,
+            "precio_unitario": 58.0
+          }
+        ],
+        "base": 2320.0,
+        "iva": 487.2,
+        "total": 2807.2,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_04.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Electro Componentes Jarama S.L.",
+        "cif_proveedor": "B55555554",
+        "numero_factura": "FV1028",
+        "fecha": "2026-12-10",
+        "pedido": "PO-26-4004",
+        "lineas": [
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 5,
+            "precio_unitario": 12.75
+          }
+        ],
+        "base": 63.75,
+        "iva": 13.39,
+        "total": 77.14,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_05.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Limpiezas Manzanares S.L.",
+        "cif_proveedor": "B66666663",
+        "numero_factura": "2026-1035",
+        "fecha": "2026-12-09",
+        "pedido": "PO-26-4005",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 5,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Guantes nitrilo (caja 100)",
+            "cantidad": 10,
+            "precio_unitario": 8.5
+          },
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 5,
+            "precio_unitario": 17.3
+          }
+        ],
+        "base": 461.5,
+        "iva": 96.91,
+        "total": 558.41,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_06.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1042",
+        "fecha": "2026-12-08",
+        "pedido": "PO-26-4006",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 5,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Guantes nitrilo (caja 100)",
+            "cantidad": 10,
+            "precio_unitario": 8.5
+          },
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 20,
+            "precio_unitario": 4.2
+          }
+        ],
+        "base": 459.0,
+        "iva": 96.39,
+        "total": 555.39,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_07.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Papelería Técnica Norte S.A.",
+        "cif_proveedor": "A22222227",
+        "numero_factura": "FV1049",
+        "fecha": "2026-12-07",
+        "pedido": "PO-26-4007",
+        "lineas": [
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 20,
+            "precio_unitario": 1.9
+          },
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 10,
+            "precio_unitario": 4.2
+          }
+        ],
+        "base": 80.0,
+        "iva": 16.8,
+        "total": 96.8,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_08.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Hidráulica Guadarrama S.L.",
+        "cif_proveedor": "B33333336",
+        "numero_factura": "2026-1056",
+        "fecha": "2026-12-06",
+        "pedido": "PO-26-4008",
+        "lineas": [
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 20,
+            "precio_unitario": 12.75
+          }
+        ],
+        "base": 255.0,
+        "iva": 53.55,
+        "total": 308.55,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_09.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Logística Henares S.L.",
+        "cif_proveedor": "B44444445",
+        "numero_factura": "A1063",
+        "fecha": "2026-12-05",
+        "pedido": "PO-26-4009",
+        "lineas": [
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 5,
+            "precio_unitario": 17.3
+          }
+        ],
+        "base": 86.5,
+        "iva": 18.16,
+        "total": 104.66,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_10.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Electro Componentes Jarama S.L.",
+        "cif_proveedor": "B55555554",
+        "numero_factura": "FV1070",
+        "fecha": "2026-12-04",
+        "pedido": "PO-26-4010",
+        "lineas": [
+          {
+            "descripcion": "Guantes nitrilo (caja 100)",
+            "cantidad": 40,
+            "precio_unitario": 8.5
+          },
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 20,
+            "precio_unitario": 12.75
+          },
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 40,
+            "precio_unitario": 39.9
+          }
+        ],
+        "base": 2191,
+        "iva": 460.11,
+        "total": 2651.11,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_11.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Limpiezas Manzanares S.L.",
+        "cif_proveedor": "B66666663",
+        "numero_factura": "2026-1077",
+        "fecha": "2026-12-03",
+        "pedido": "PO-26-4011",
+        "lineas": [
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 10,
+            "precio_unitario": 39.9
+          },
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 10,
+            "precio_unitario": 64
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 10,
+            "precio_unitario": 1.9
+          }
+        ],
+        "base": 1058,
+        "iva": 222.18,
+        "total": 1280.18,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_12.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1084",
+        "fecha": "2026-12-02",
+        "pedido": "PO-26-4012",
+        "lineas": [
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 40,
+            "precio_unitario": 11.0
+          }
+        ],
+        "base": 440.0,
+        "iva": 92.4,
+        "total": 532.4,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_13.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Papelería Técnica Norte S.A.",
+        "cif_proveedor": "A22222227",
+        "numero_factura": "FV1091",
+        "fecha": "2026-12-01",
+        "pedido": "PO-26-4013",
+        "lineas": [
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 5,
+            "precio_unitario": 39.9
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 5,
+            "precio_unitario": 11
+          }
+        ],
+        "base": 254.5,
+        "iva": 53.45,
+        "total": 307.95,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_14.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Hidráulica Guadarrama S.L.",
+        "cif_proveedor": "B33333336",
+        "numero_factura": "2026-1098",
+        "fecha": "2026-11-30",
+        "pedido": "PO-26-4014",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 20,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 10,
+            "precio_unitario": 1.9
+          },
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 40,
+            "precio_unitario": 17.3
+          }
+        ],
+        "base": 1871.0,
+        "iva": 392.91,
+        "total": 2263.91,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_15.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Logística Henares S.L.",
+        "cif_proveedor": "B44444445",
+        "numero_factura": "A1105",
+        "fecha": "2026-11-29",
+        "pedido": "PO-26-4015",
+        "lineas": [
+          {
+            "descripcion": "Guantes nitrilo (caja 100)",
+            "cantidad": 20,
+            "precio_unitario": 8.5
+          },
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 20,
+            "precio_unitario": 4.2
+          }
+        ],
+        "base": 254.0,
+        "iva": 53.34,
+        "total": 307.34,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_16.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Electro Componentes Jarama S.L.",
+        "cif_proveedor": "B55555554",
+        "numero_factura": "FV1112",
+        "fecha": "2026-11-28",
+        "pedido": "PO-26-4016",
+        "lineas": [
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 40,
+            "precio_unitario": 64.0
+          },
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 5,
+            "precio_unitario": 39.9
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 5,
+            "precio_unitario": 11.0
+          }
+        ],
+        "base": 2814.5,
+        "iva": 591.04,
+        "total": 3405.54,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_17.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Limpiezas Manzanares S.L.",
+        "cif_proveedor": "B66666663",
+        "numero_factura": "2026-1119",
+        "fecha": "2026-11-27",
+        "pedido": "PO-26-4017",
+        "lineas": [
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 5,
+            "precio_unitario": 39.9
+          },
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 20,
+            "precio_unitario": 4.2
+          }
+        ],
+        "base": 283.5,
+        "iva": 59.53,
+        "total": 343.03,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_18.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1126",
+        "fecha": "2026-11-26",
+        "pedido": "PO-26-4018",
+        "lineas": [
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 40,
+            "precio_unitario": 39.9
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 20,
+            "precio_unitario": 11.0
+          },
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 5,
+            "precio_unitario": 64.0
+          }
+        ],
+        "base": 2136.0,
+        "iva": 448.56,
+        "total": 2584.56,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_19.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Papelería Técnica Norte S.A.",
+        "cif_proveedor": "A22222227",
+        "numero_factura": "FV1133",
+        "fecha": "2026-11-25",
+        "pedido": "PO-26-4019",
+        "lineas": [
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 5,
+            "precio_unitario": 64.0
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 40,
+            "precio_unitario": 1.9
+          }
+        ],
+        "base": 396.0,
+        "iva": 83.16,
+        "total": 479.16,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_20.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Hidráulica Guadarrama S.L.",
+        "cif_proveedor": "B33333336",
+        "numero_factura": "2026-1140",
+        "fecha": "2026-11-24",
+        "pedido": "PO-26-4020",
+        "lineas": [
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 20,
+            "precio_unitario": 12.75
+          }
+        ],
+        "base": 255.0,
+        "iva": 53.55,
+        "total": 308.55,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_21.pdf",
+      "caso": "ok",
+      "extraida": {
+        "proveedor": "Logística Henares S.L.",
+        "cif_proveedor": "B44444445",
+        "numero_factura": "A1147",
+        "fecha": "2026-11-23",
+        "pedido": "PO-26-4021",
+        "lineas": [
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 40,
+            "precio_unitario": 12.75
+          }
+        ],
+        "base": 510.0,
+        "iva": 107.1,
+        "total": 617.1,
+        "dudas": ""
+      },
+      "decision": "aprobada",
+      "motivo": "",
+      "detalles": [],
+      "esperado": [
+        "aprobada",
+        ""
+      ],
+      "acierto": true,
+      "errores_extraccion": []
+    },
+    {
+      "archivo": "factura_22.pdf",
+      "caso": "precio",
+      "extraida": {
+        "proveedor": "Electro Componentes Jarama S.L.",
+        "cif_proveedor": "B55555554",
+        "numero_factura": "FV1154",
+        "fecha": "2026-11-22",
+        "pedido": "PO-26-4022",
+        "lineas": [
+          {
+            "descripcion": "Detergente industrial 25 L",
+            "cantidad": 10,
+            "precio_unitario": 44.69
+          },
+          {
+            "descripcion": "Rodamiento 6204",
+            "cantidad": 40,
+            "precio_unitario": 4.2
+          }
+        ],
+        "base": 614.9,
+        "iva": 129.13,
+        "total": 744.03,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "precio",
+      "detalles": [
+        "'Detergente industrial 25 L': 44.69 € frente a 39.90 € pactados"
+      ],
+      "esperado": [
+        "revisar",
+        "precio"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura FV1154 de Electro Componentes Jarama S.L. (pedido PO-26-4022, total 744,03 €) factura el «Detergente industrial 25 L» a 44,69 € por unidad, frente a los 39,90 € pactados: una diferencia de 4,79 € por unidad. Propongo retener el pago y llamar al proveedor para que emita un abono por la diferencia o una factura rectificativa ajustada al precio del pedido. Conviene también confirmar con compras que el artículo y el precio pactado son los correctos, ya que no es un producto habitual de este proveedor."
+    },
+    {
+      "archivo": "factura_23.pdf",
+      "caso": "cantidad",
+      "extraida": {
+        "proveedor": "Limpiezas Manzanares S.L.",
+        "cif_proveedor": "B66666663",
+        "numero_factura": "2026-1161",
+        "fecha": "2026-11-21",
+        "pedido": "PO-26-4023",
+        "lineas": [
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 10,
+            "precio_unitario": 17.3
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 40,
+            "precio_unitario": 11.0
+          }
+        ],
+        "base": 613.0,
+        "iva": 128.73,
+        "total": 741.73,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "cantidad",
+      "detalles": [
+        "'Filtro aceite HF-35': facturadas 10, recibidas 5"
+      ],
+      "esperado": [
+        "revisar",
+        "cantidad"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura 2026-1161 de Limpiezas Manzanares S.L. (pedido PO-26-4023, total 741,73 €) tiene una diferencia de cantidad: se han facturado 10 unidades de \"Filtro aceite HF-35\" pero solo constan 5 recibidas. Propongo confirmar con almacén que no hay una segunda entrega pendiente de registrar y, si se confirma la falta, pedir al proveedor un abono por las 5 unidades no recibidas antes de aprobar el pago."
+    },
+    {
+      "archivo": "factura_24.pdf",
+      "caso": "sin_pedido",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1168",
+        "fecha": "2026-11-20",
+        "pedido": "",
+        "lineas": [
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 40,
+            "precio_unitario": 11.0
+          },
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 10,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 10,
+            "precio_unitario": 1.9
+          }
+        ],
+        "base": 1039.0,
+        "iva": 218.19,
+        "total": 1257.19,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "sin_pedido",
+      "detalles": [
+        "Sin pedido reconocible ('')"
+      ],
+      "esperado": [
+        "revisar",
+        "sin_pedido"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura A1168 de Suministros Industriales Tajo S.L., por 1.257,19 €, llegó sin número de pedido, así que no podemos cruzarla con ninguna compra autorizada. Propongo contactar con el proveedor para que nos indique la referencia del pedido. Si no la tienen, habría que preguntar a almacén y a los departamentos compradores quién solicitó el material. Hasta confirmar que la compra estaba aprobada, conviene dejar la factura retenida y sin pagar."
+    },
+    {
+      "archivo": "factura_25.pdf",
+      "caso": "duplicada",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1168",
+        "fecha": "2026-11-20",
+        "pedido": "",
+        "lineas": [
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 40,
+            "precio_unitario": 11.0
+          },
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 10,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 10,
+            "precio_unitario": 1.9
+          }
+        ],
+        "base": 1039.0,
+        "iva": 218.19,
+        "total": 1257.19,
+        "dudas": ""
+      },
+      "decision": "duplicada",
+      "motivo": "duplicada",
+      "detalles": [
+        "Misma factura que factura_24.pdf"
+      ],
+      "esperado": [
+        "duplicada",
+        "duplicada"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura A1168 de Suministros Industriales Tajo S.L. por 1.257,19 € es un duplicado de la ya registrada en factura_24.pdf y además no tiene número de pedido asociado. Propongo no contabilizarla ni pagarla, comprobar en el sistema si la original ya está abonada y, si aparece registrada dos veces, pedir al proveedor un abono que anule el duplicado."
+    },
+    {
+      "archivo": "factura_26.pdf",
+      "caso": "cerrado",
+      "extraida": {
+        "proveedor": "Hidráulica Guadarrama S.L.",
+        "cif_proveedor": "B33333336",
+        "numero_factura": "2026-1182",
+        "fecha": "2026-11-18",
+        "pedido": "PO-26-4026",
+        "lineas": [
+          {
+            "descripcion": "Manguera hidráulica 1/2\" (m)",
+            "cantidad": 5,
+            "precio_unitario": 12.75
+          }
+        ],
+        "base": 63.75,
+        "iva": 13.39,
+        "total": 77.14,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "pedido_cerrado",
+      "detalles": [
+        "El pedido PO-26-4026 está cerrado"
+      ],
+      "esperado": [
+        "revisar",
+        "pedido_cerrado"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura 2026-1182 de Hidráulica Guadarrama S.L. por 77,14 € se refiere al pedido PO-26-4026, que ya está cerrado, por lo que no puede casarse automáticamente. Propongo revisar si ese importe ya se pagó en otra factura del mismo pedido, para descartar un duplicado, y confirmar con compras si corresponde a una entrega o cargo adicional no previsto. Si no hay justificación, conviene llamar al proveedor para pedir la anulación o un abono."
+    },
+    {
+      "archivo": "factura_27.pdf",
+      "caso": "aritmetica",
+      "extraida": {
+        "proveedor": "Logística Henares S.L.",
+        "cif_proveedor": "B44444445",
+        "numero_factura": "A1189",
+        "fecha": "2026-11-17",
+        "pedido": "PO-26-4027",
+        "lineas": [
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 20,
+            "precio_unitario": 1.9
+          },
+          {
+            "descripcion": "Palé europeo",
+            "cantidad": 5,
+            "precio_unitario": 11.0
+          }
+        ],
+        "base": 193.0,
+        "iva": 19.53,
+        "total": 112.53,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "aritmetica",
+      "detalles": [
+        "Las cuentas no cuadran: líneas 93.00, base 193.00, IVA 19.53, total 112.53"
+      ],
+      "esperado": [
+        "revisar",
+        "aritmetica"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura A1189 de Logística Henares S.L. (pedido PO-26-4027) tiene un error en la base imponible: indica 193,00 € cuando la suma de las líneas es 93,00 €. El IVA de 19,53 € (21 % sobre 93,00) y el total de 112,53 € sí son coherentes con las líneas, así que parece una errata en la base. Propongo no contabilizarla aún y pedir al proveedor una factura rectificativa con la base correcta de 93,00 € antes de aprobar el pago de 112,53 €."
+    },
+    {
+      "archivo": "factura_28.pdf",
+      "caso": "cif",
+      "extraida": {
+        "proveedor": "Electro Componentes Jarama S.L.",
+        "cif_proveedor": "B99999990",
+        "numero_factura": "FV1196",
+        "fecha": "2026-11-16",
+        "pedido": "PO-26-4028",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 20,
+            "precio_unitario": 58.0
+          }
+        ],
+        "base": 1160.0,
+        "iva": 243.6,
+        "total": 1403.6,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "cif",
+      "detalles": [
+        "El CIF de la factura (B99999990) no es el del proveedor del pedido (B55555554)"
+      ],
+      "esperado": [
+        "revisar",
+        "cif"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura FV1196 de Electro Componentes Jarama S.L. (1.403,60 €, pedido PO-26-4028) lleva el CIF B99999990, que no coincide con el del proveedor del pedido (B55555554). Propongo bloquear el pago y llamar al proveedor para confirmar si es un error de emisión o si la factura corresponde a otra sociedad. Si es un error, pediremos una factura rectificativa con el CIF correcto antes de contabilizarla."
+    },
+    {
+      "archivo": "factura_29.pdf",
+      "caso": "precio",
+      "extraida": {
+        "proveedor": "Limpiezas Manzanares S.L.",
+        "cif_proveedor": "B66666663",
+        "numero_factura": "2026-1203",
+        "fecha": "2026-11-15",
+        "pedido": "PO-26-4029",
+        "lineas": [
+          {
+            "descripcion": "Tóner láser negro",
+            "cantidad": 5,
+            "precio_unitario": 71.68
+          },
+          {
+            "descripcion": "Cinta embalar 48 mm",
+            "cantidad": 40,
+            "precio_unitario": 1.9
+          },
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 40,
+            "precio_unitario": 17.3
+          }
+        ],
+        "base": 1126.4,
+        "iva": 236.54,
+        "total": 1362.94,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "precio",
+      "detalles": [
+        "'Tóner láser negro': 71.68 € frente a 64.00 € pactados"
+      ],
+      "esperado": [
+        "revisar",
+        "precio"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura 2026-1203 de Limpiezas Manzanares S.L. (pedido PO-26-4029, total 1.362,94 €) cobra el tóner láser negro a 71,68 € por unidad, frente a los 64,00 € pactados, lo que supone 7,68 € de más por unidad. Proponemos retener el pago de esta línea, llamar al proveedor para confirmar el precio acordado y solicitar un abono por la diferencia sobre las unidades facturadas antes de aprobar la factura."
+    },
+    {
+      "archivo": "factura_30.pdf",
+      "caso": "cantidad",
+      "extraida": {
+        "proveedor": "Suministros Industriales Tajo S.L.",
+        "cif_proveedor": "B11111118",
+        "numero_factura": "A1210",
+        "fecha": "2026-11-14",
+        "pedido": "PO-26-4030",
+        "lineas": [
+          {
+            "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+            "cantidad": 5,
+            "precio_unitario": 58.0
+          },
+          {
+            "descripcion": "Filtro aceite HF-35",
+            "cantidad": 40,
+            "precio_unitario": 17.3
+          }
+        ],
+        "base": 982.0,
+        "iva": 206.22,
+        "total": 1188.22,
+        "dudas": ""
+      },
+      "decision": "revisar",
+      "motivo": "cantidad",
+      "detalles": [
+        "'Cable 2,5 mm² (rollo 100 m)': facturadas 5, recibidas 2"
+      ],
+      "esperado": [
+        "revisar",
+        "cantidad"
+      ],
+      "acierto": true,
+      "errores_extraccion": [],
+      "nota": "La factura A1210 de Suministros Industriales Tajo S.L. (pedido PO-26-4030, total 1.188,22 €) cobra 5 rollos de cable 2,5 mm² de 100 m, pero en almacén solo constan 2 recibidos. Propongo retener el pago, confirmar con almacén que no hay entregas pendientes de registrar y, si se confirma la diferencia, solicitar al proveedor un abono por los 3 rollos no recibidos."
+    }
+  ]
+}

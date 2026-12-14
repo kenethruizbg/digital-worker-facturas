@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Worker · facturas de proveedor</title>
+<style>
+  :root { --bg:#f6f6f3; --panel:#fff; --ink:#1c1c1a; --mute:#6b6a66; --line:#e3e2dc; --acc:#2d3f8f; --mono:ui-monospace,"SF Mono",Menlo,monospace; }
+  * { box-sizing:border-box; margin:0 }
+  body { font:15px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif; color:var(--ink); background:var(--bg) }
+  header { padding:14px 24px; background:var(--panel); border-bottom:1px solid var(--line); display:flex; gap:16px; align-items:baseline }
+  header h1 { font-size:16px } header span { color:var(--mute); font-size:13px }
+  main { padding:20px 24px; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:20px }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); margin:0 0 10px }
+  .kpis { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px; grid-column:1/-1 }
+  .kpi { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 14px; min-width:140px }
+  .kpi small { color:var(--mute); font-size:12px } .kpi div { font-size:22px; font-weight:650 }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13.5px }
+  th,td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top }
+  th { font-size:12px; color:var(--mute); background:#fafaf7 }
+  tr.sel td { background:#eef1fb } tr { cursor:pointer }
+  td.num { text-align:right; font-variant-numeric:tabular-nums }
+  .tag { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600 }
+  .pagada { background:#e5f4ea; color:#13703a } .no_vencida { background:#eef0ed; color:#5a5f5c }
+  .vencida, .parcial { background:#fdeceb; color:#b42318 } .duplicado { background:#fff1dc; color:#9a4b00 }
+  .revisar { background:#efe9ff; color:#5b3cc4 } .aprobada { background:#e5f4ea; color:#13703a } .duplicada { background:#fff1dc; color:#9a4b00 }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; position:sticky; top:16px }
+  .panel h3 { font-size:15px; margin-bottom:6px } .panel p { color:var(--mute); font-size:13.5px; margin:6px 0 }
+  pre { font:12.5px/1.5 var(--mono); white-space:pre-wrap; background:#fafaf7; border:1px solid var(--line); border-radius:8px; padding:10px; margin-top:8px }
+  a { color:var(--acc) }
+</style>
+</head>
+<body>
+<header><h1>Digital Worker de facturas</h1><span>30 facturas de proveedor → extracción con Claude → validación contra pedido y albarán con reglas → nota para el revisor · datos ficticios</span></header>
+<main>
+  <div class="kpis" id="kpis"></div>
+  <section><h2>Facturas</h2><table><thead><tr><th>Factura</th><th>Proveedor</th><th class="num">Total</th><th>Pedido</th><th>Estado</th></tr></thead><tbody id="filas"></tbody></table></section>
+  <section><h2>Detalle</h2><div class="panel" id="detalle"><p>Selecciona una factura.</p></div></section>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t ?? "").replace(/[&<>]/g, (c) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;" }[c]));
+const eur = (x) => Number(x).toLocaleString("es-ES", { style:"currency", currency:"EUR" });
+const NOMBRE = { aprobada:"aprobada", revisar:"revisión humana", duplicada:"duplicada" };
+let datos;
+
+function detalle(i) {
+  document.querySelectorAll("#filas tr").forEach((tr, j) => tr.classList.toggle("sel", i === j));
+  const r = datos.filas[i], f = r.extraida;
+  $("#detalle").innerHTML = `<h3>${esc(f.numero_factura)} · ${esc(f.proveedor)}</h3>
+    <span class="tag ${r.decision}">${NOMBRE[r.decision]}</span>${r.motivo ? ` <b>${esc(r.motivo)}</b>` : ""}
+    ${r.detalles.map((d) => `<p>${esc(d)}</p>`).join("") || "<p>Cuadra con el pedido y con lo recibido en almacén.</p>"}
+    ${r.nota ? `<h2 style="margin-top:14px">Nota para el revisor</h2><pre>${esc(r.nota)}</pre>` : ""}
+    <p><a href="/facturas/${encodeURIComponent(r.archivo)}" target="_blank">Ver PDF original</a></p>
+    <pre>${esc(JSON.stringify(f, null, 2))}</pre>`;
+}
+
+(async () => {
+  datos = await (await fetch("/api/ejecucion")).json();
+  const k = (t, v) => `<div class="kpi"><small>${t}</small><div>${v}</div></div>`;
+  $("#kpis").innerHTML = k("Campos extraídos bien", `${datos.campos_correctos}/${datos.campos_totales}`) +
+    k("Decisiones correctas", `${datos.decisiones_correctas}/${datos.facturas}`) + k("Aprobadas sin tocar", datos.aprobadas) +
+    k("A revisión humana", datos.a_revision) + k("Aprobadas indebidamente", datos.aprobadas_indebidamente) + k("Tiempo total", datos.segundos + " s");
+  $("#filas").innerHTML = datos.filas.map((r, i) => `<tr onclick="detalle(${i})"><td>${esc(r.extraida.numero_factura)}</td><td>${esc(r.extraida.proveedor)}</td>
+    <td class="num">${eur(r.extraida.total)}</td><td>${esc(r.extraida.pedido || "—")}</td><td><span class="tag ${r.decision}">${NOMBRE[r.decision]}</span></td></tr>`).join("");
+  detalle(datos.filas.findIndex((r) => r.decision !== "aprobada"));
+})();
+</script>
+</body>
+</html>

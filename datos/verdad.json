@@ -1,0 +1,882 @@
+[
+  {
+    "archivo": "factura_01.pdf",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "cif_impreso": "A22222227",
+    "numero": "FV1007",
+    "fecha": "2026-12-13",
+    "pedido": "PO-26-4001",
+    "pedido_impreso": "PO-26-4001",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 5,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      }
+    ],
+    "base": 299.5,
+    "base_impresa": 299.5,
+    "iva": 62.89,
+    "total": 362.39,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_02.pdf",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "cif_impreso": "B33333336",
+    "numero": "2026-1014",
+    "fecha": "2026-12-12",
+    "pedido": "PO-26-4002",
+    "pedido_impreso": "PO-26-4002",
+    "lineas": [
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 5,
+        "precio_unitario": 4.2
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 10,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 716.0,
+    "base_impresa": 716.0,
+    "iva": 150.36,
+    "total": 866.36,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_03.pdf",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "cif_impreso": "B44444445",
+    "numero": "A1021",
+    "fecha": "2026-12-11",
+    "pedido": "PO-26-4003",
+    "pedido_impreso": "PO-26-4003",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 40,
+        "precio_unitario": 58.0
+      }
+    ],
+    "base": 2320.0,
+    "base_impresa": 2320.0,
+    "iva": 487.2,
+    "total": 2807.2,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_04.pdf",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "cif_impreso": "B55555554",
+    "numero": "FV1028",
+    "fecha": "2026-12-10",
+    "pedido": "PO-26-4004",
+    "pedido_impreso": "PO-26-4004",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 5,
+        "precio_unitario": 12.75
+      }
+    ],
+    "base": 63.75,
+    "base_impresa": 63.75,
+    "iva": 13.39,
+    "total": 77.14,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_05.pdf",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "cif_impreso": "B66666663",
+    "numero": "2026-1035",
+    "fecha": "2026-12-09",
+    "pedido": "PO-26-4005",
+    "pedido_impreso": "PO-26-4005",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 10,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 5,
+        "precio_unitario": 17.3
+      }
+    ],
+    "base": 461.5,
+    "base_impresa": 461.5,
+    "iva": 96.91,
+    "total": 558.41,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_06.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1042",
+    "fecha": "2026-12-08",
+    "pedido": "PO-26-4006",
+    "pedido_impreso": "PO-26-4006",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 10,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "base": 459.0,
+    "base_impresa": 459.0,
+    "iva": 96.39,
+    "total": 555.39,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_07.pdf",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "cif_impreso": "A22222227",
+    "numero": "FV1049",
+    "fecha": "2026-12-07",
+    "pedido": "PO-26-4007",
+    "pedido_impreso": "PO-26-4007",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 20,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 10,
+        "precio_unitario": 4.2
+      }
+    ],
+    "base": 80.0,
+    "base_impresa": 80.0,
+    "iva": 16.8,
+    "total": 96.8,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_08.pdf",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "cif_impreso": "B33333336",
+    "numero": "2026-1056",
+    "fecha": "2026-12-06",
+    "pedido": "PO-26-4008",
+    "pedido_impreso": "PO-26-4008",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      }
+    ],
+    "base": 255.0,
+    "base_impresa": 255.0,
+    "iva": 53.55,
+    "total": 308.55,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_09.pdf",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "cif_impreso": "B44444445",
+    "numero": "A1063",
+    "fecha": "2026-12-05",
+    "pedido": "PO-26-4009",
+    "pedido_impreso": "PO-26-4009",
+    "lineas": [
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 5,
+        "precio_unitario": 17.3
+      }
+    ],
+    "base": 86.5,
+    "base_impresa": 86.5,
+    "iva": 18.16,
+    "total": 104.66,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_10.pdf",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "cif_impreso": "B55555554",
+    "numero": "FV1070",
+    "fecha": "2026-12-04",
+    "pedido": "PO-26-4010",
+    "pedido_impreso": "PO-26-4010",
+    "lineas": [
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 40,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      },
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 40,
+        "precio_unitario": 39.9
+      }
+    ],
+    "base": 2191.0,
+    "base_impresa": 2191.0,
+    "iva": 460.11,
+    "total": 2651.11,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_11.pdf",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "cif_impreso": "B66666663",
+    "numero": "2026-1077",
+    "fecha": "2026-12-03",
+    "pedido": "PO-26-4011",
+    "pedido_impreso": "PO-26-4011",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 10,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 10,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      }
+    ],
+    "base": 1058.0,
+    "base_impresa": 1058.0,
+    "iva": 222.18,
+    "total": 1280.18,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_12.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1084",
+    "fecha": "2026-12-02",
+    "pedido": "PO-26-4012",
+    "pedido_impreso": "PO-26-4012",
+    "lineas": [
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 440.0,
+    "base_impresa": 440.0,
+    "iva": 92.4,
+    "total": 532.4,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_13.pdf",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "cif_impreso": "A22222227",
+    "numero": "FV1091",
+    "fecha": "2026-12-01",
+    "pedido": "PO-26-4013",
+    "pedido_impreso": "PO-26-4013",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 254.5,
+    "base_impresa": 254.5,
+    "iva": 53.45,
+    "total": 307.95,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_14.pdf",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "cif_impreso": "B33333336",
+    "numero": "2026-1098",
+    "fecha": "2026-11-30",
+    "pedido": "PO-26-4014",
+    "pedido_impreso": "PO-26-4014",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 20,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "base": 1871.0,
+    "base_impresa": 1871.0,
+    "iva": 392.91,
+    "total": 2263.91,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_15.pdf",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "cif_impreso": "B44444445",
+    "numero": "A1105",
+    "fecha": "2026-11-29",
+    "pedido": "PO-26-4015",
+    "pedido_impreso": "PO-26-4015",
+    "lineas": [
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 20,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "base": 254.0,
+    "base_impresa": 254.0,
+    "iva": 53.34,
+    "total": 307.34,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_16.pdf",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "cif_impreso": "B55555554",
+    "numero": "FV1112",
+    "fecha": "2026-11-28",
+    "pedido": "PO-26-4016",
+    "pedido_impreso": "PO-26-4016",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 40,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 2814.5,
+    "base_impresa": 2814.5,
+    "iva": 591.04,
+    "total": 3405.54,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_17.pdf",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "cif_impreso": "B66666663",
+    "numero": "2026-1119",
+    "fecha": "2026-11-27",
+    "pedido": "PO-26-4017",
+    "pedido_impreso": "PO-26-4017",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "base": 283.5,
+    "base_impresa": 283.5,
+    "iva": 59.53,
+    "total": 343.03,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_18.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1126",
+    "fecha": "2026-11-26",
+    "pedido": "PO-26-4018",
+    "pedido_impreso": "PO-26-4018",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 40,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 20,
+        "precio_unitario": 11.0
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 64.0
+      }
+    ],
+    "base": 2136.0,
+    "base_impresa": 2136.0,
+    "iva": 448.56,
+    "total": 2584.56,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_19.pdf",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "cif_impreso": "A22222227",
+    "numero": "FV1133",
+    "fecha": "2026-11-25",
+    "pedido": "PO-26-4019",
+    "pedido_impreso": "PO-26-4019",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 40,
+        "precio_unitario": 1.9
+      }
+    ],
+    "base": 396.0,
+    "base_impresa": 396.0,
+    "iva": 83.16,
+    "total": 479.16,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_20.pdf",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "cif_impreso": "B33333336",
+    "numero": "2026-1140",
+    "fecha": "2026-11-24",
+    "pedido": "PO-26-4020",
+    "pedido_impreso": "PO-26-4020",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      }
+    ],
+    "base": 255.0,
+    "base_impresa": 255.0,
+    "iva": 53.55,
+    "total": 308.55,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_21.pdf",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "cif_impreso": "B44444445",
+    "numero": "A1147",
+    "fecha": "2026-11-23",
+    "pedido": "PO-26-4021",
+    "pedido_impreso": "PO-26-4021",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 40,
+        "precio_unitario": 12.75
+      }
+    ],
+    "base": 510.0,
+    "base_impresa": 510.0,
+    "iva": 107.1,
+    "total": 617.1,
+    "caso": "ok",
+    "decision": "aprobada",
+    "motivo": ""
+  },
+  {
+    "archivo": "factura_22.pdf",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "cif_impreso": "B55555554",
+    "numero": "FV1154",
+    "fecha": "2026-11-22",
+    "pedido": "PO-26-4022",
+    "pedido_impreso": "PO-26-4022",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 10,
+        "precio_unitario": 44.69
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 40,
+        "precio_unitario": 4.2
+      }
+    ],
+    "base": 614.9,
+    "base_impresa": 614.9,
+    "iva": 129.13,
+    "total": 744.03,
+    "caso": "precio",
+    "decision": "revisar",
+    "motivo": "precio"
+  },
+  {
+    "archivo": "factura_23.pdf",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "cif_impreso": "B66666663",
+    "numero": "2026-1161",
+    "fecha": "2026-11-21",
+    "pedido": "PO-26-4023",
+    "pedido_impreso": "PO-26-4023",
+    "lineas": [
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 10,
+        "precio_unitario": 17.3
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 613.0,
+    "base_impresa": 613.0,
+    "iva": 128.73,
+    "total": 741.73,
+    "caso": "cantidad",
+    "decision": "revisar",
+    "motivo": "cantidad"
+  },
+  {
+    "archivo": "factura_24.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1168",
+    "fecha": "2026-11-20",
+    "pedido": "PO-26-4024",
+    "pedido_impreso": "",
+    "lineas": [
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      },
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 10,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      }
+    ],
+    "base": 1039.0,
+    "base_impresa": 1039.0,
+    "iva": 218.19,
+    "total": 1257.19,
+    "caso": "sin_pedido",
+    "decision": "revisar",
+    "motivo": "sin_pedido"
+  },
+  {
+    "archivo": "factura_25.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1168",
+    "fecha": "2026-11-20",
+    "pedido": "PO-26-4024",
+    "pedido_impreso": "",
+    "lineas": [
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      },
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 10,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      }
+    ],
+    "base": 1039.0,
+    "base_impresa": 1039.0,
+    "iva": 218.19,
+    "total": 1257.19,
+    "caso": "duplicada",
+    "decision": "duplicada",
+    "motivo": "duplicada"
+  },
+  {
+    "archivo": "factura_26.pdf",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "cif_impreso": "B33333336",
+    "numero": "2026-1182",
+    "fecha": "2026-11-18",
+    "pedido": "PO-26-4026",
+    "pedido_impreso": "PO-26-4026",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 5,
+        "precio_unitario": 12.75
+      }
+    ],
+    "base": 63.75,
+    "base_impresa": 63.75,
+    "iva": 13.39,
+    "total": 77.14,
+    "caso": "cerrado",
+    "decision": "revisar",
+    "motivo": "pedido_cerrado"
+  },
+  {
+    "archivo": "factura_27.pdf",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "cif_impreso": "B44444445",
+    "numero": "A1189",
+    "fecha": "2026-11-17",
+    "pedido": "PO-26-4027",
+    "pedido_impreso": "PO-26-4027",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 20,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "base": 93.0,
+    "base_impresa": 193.0,
+    "iva": 19.53,
+    "total": 112.53,
+    "caso": "aritmetica",
+    "decision": "revisar",
+    "motivo": "aritmetica"
+  },
+  {
+    "archivo": "factura_28.pdf",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "cif_impreso": "B99999990",
+    "numero": "FV1196",
+    "fecha": "2026-11-16",
+    "pedido": "PO-26-4028",
+    "pedido_impreso": "PO-26-4028",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 20,
+        "precio_unitario": 58.0
+      }
+    ],
+    "base": 1160.0,
+    "base_impresa": 1160.0,
+    "iva": 243.6,
+    "total": 1403.6,
+    "caso": "cif",
+    "decision": "revisar",
+    "motivo": "cif"
+  },
+  {
+    "archivo": "factura_29.pdf",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "cif_impreso": "B66666663",
+    "numero": "2026-1203",
+    "fecha": "2026-11-15",
+    "pedido": "PO-26-4029",
+    "pedido_impreso": "PO-26-4029",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 71.68
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 40,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "base": 1126.4,
+    "base_impresa": 1126.4,
+    "iva": 236.54,
+    "total": 1362.94,
+    "caso": "precio",
+    "decision": "revisar",
+    "motivo": "precio"
+  },
+  {
+    "archivo": "factura_30.pdf",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "cif_impreso": "B11111118",
+    "numero": "A1210",
+    "fecha": "2026-11-14",
+    "pedido": "PO-26-4030",
+    "pedido_impreso": "PO-26-4030",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "base": 982.0,
+    "base_impresa": 982.0,
+    "iva": 206.22,
+    "total": 1188.22,
+    "caso": "cantidad",
+    "decision": "revisar",
+    "motivo": "cantidad"
+  }
+]

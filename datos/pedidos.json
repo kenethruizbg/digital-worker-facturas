@@ -1,0 +1,646 @@
+[
+  {
+    "pedido": "PO-26-4001",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 5,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      }
+    ],
+    "recibido": {
+      "Cinta embalar 48 mm": 5,
+      "Cable 2,5 mm² (rollo 100 m)": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4002",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 5,
+        "precio_unitario": 4.2
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 10,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Rodamiento 6204": 5,
+      "Tóner láser negro": 10,
+      "Palé europeo": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4003",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 40,
+        "precio_unitario": 58.0
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4004",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 5,
+        "precio_unitario": 12.75
+      }
+    ],
+    "recibido": {
+      "Manguera hidráulica 1/2\" (m)": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4005",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 10,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 5,
+        "precio_unitario": 17.3
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 5,
+      "Guantes nitrilo (caja 100)": 10,
+      "Filtro aceite HF-35": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4006",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 10,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 5,
+      "Guantes nitrilo (caja 100)": 10,
+      "Rodamiento 6204": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4007",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 20,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 10,
+        "precio_unitario": 4.2
+      }
+    ],
+    "recibido": {
+      "Cinta embalar 48 mm": 20,
+      "Rodamiento 6204": 10
+    }
+  },
+  {
+    "pedido": "PO-26-4008",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      }
+    ],
+    "recibido": {
+      "Manguera hidráulica 1/2\" (m)": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4009",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 5,
+        "precio_unitario": 17.3
+      }
+    ],
+    "recibido": {
+      "Filtro aceite HF-35": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4010",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 40,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      },
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 40,
+        "precio_unitario": 39.9
+      }
+    ],
+    "recibido": {
+      "Guantes nitrilo (caja 100)": 40,
+      "Manguera hidráulica 1/2\" (m)": 20,
+      "Detergente industrial 25 L": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4011",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 10,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 10,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      }
+    ],
+    "recibido": {
+      "Detergente industrial 25 L": 10,
+      "Tóner láser negro": 10,
+      "Cinta embalar 48 mm": 10
+    }
+  },
+  {
+    "pedido": "PO-26-4012",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Palé europeo": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4013",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Detergente industrial 25 L": 5,
+      "Palé europeo": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4014",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 20,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 20,
+      "Cinta embalar 48 mm": 10,
+      "Filtro aceite HF-35": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4015",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Guantes nitrilo (caja 100)",
+        "cantidad": 20,
+        "precio_unitario": 8.5
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "recibido": {
+      "Guantes nitrilo (caja 100)": 20,
+      "Rodamiento 6204": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4016",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 40,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Tóner láser negro": 40,
+      "Detergente industrial 25 L": 5,
+      "Palé europeo": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4017",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 5,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 20,
+        "precio_unitario": 4.2
+      }
+    ],
+    "recibido": {
+      "Detergente industrial 25 L": 5,
+      "Rodamiento 6204": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4018",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 40,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 20,
+        "precio_unitario": 11.0
+      },
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 64.0
+      }
+    ],
+    "recibido": {
+      "Detergente industrial 25 L": 40,
+      "Palé europeo": 20,
+      "Tóner láser negro": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4019",
+    "proveedor": "Papelería Técnica Norte S.A.",
+    "cif": "A22222227",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 40,
+        "precio_unitario": 1.9
+      }
+    ],
+    "recibido": {
+      "Tóner láser negro": 5,
+      "Cinta embalar 48 mm": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4020",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 20,
+        "precio_unitario": 12.75
+      }
+    ],
+    "recibido": {
+      "Manguera hidráulica 1/2\" (m)": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4021",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 40,
+        "precio_unitario": 12.75
+      }
+    ],
+    "recibido": {
+      "Manguera hidráulica 1/2\" (m)": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4022",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Detergente industrial 25 L",
+        "cantidad": 10,
+        "precio_unitario": 39.9
+      },
+      {
+        "descripcion": "Rodamiento 6204",
+        "cantidad": 40,
+        "precio_unitario": 4.2
+      }
+    ],
+    "recibido": {
+      "Detergente industrial 25 L": 10,
+      "Rodamiento 6204": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4023",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 10,
+        "precio_unitario": 17.3
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Filtro aceite HF-35": 5,
+      "Palé europeo": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4024",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 40,
+        "precio_unitario": 11.0
+      },
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 10,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 10,
+        "precio_unitario": 1.9
+      }
+    ],
+    "recibido": {
+      "Palé europeo": 40,
+      "Cable 2,5 mm² (rollo 100 m)": 10,
+      "Cinta embalar 48 mm": 10
+    }
+  },
+  {
+    "pedido": "PO-26-4026",
+    "proveedor": "Hidráulica Guadarrama S.L.",
+    "cif": "B33333336",
+    "estado": "cerrado",
+    "lineas": [
+      {
+        "descripcion": "Manguera hidráulica 1/2\" (m)",
+        "cantidad": 5,
+        "precio_unitario": 12.75
+      }
+    ],
+    "recibido": {
+      "Manguera hidráulica 1/2\" (m)": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4027",
+    "proveedor": "Logística Henares S.L.",
+    "cif": "B44444445",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 20,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Palé europeo",
+        "cantidad": 5,
+        "precio_unitario": 11.0
+      }
+    ],
+    "recibido": {
+      "Cinta embalar 48 mm": 20,
+      "Palé europeo": 5
+    }
+  },
+  {
+    "pedido": "PO-26-4028",
+    "proveedor": "Electro Componentes Jarama S.L.",
+    "cif": "B55555554",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 20,
+        "precio_unitario": 58.0
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 20
+    }
+  },
+  {
+    "pedido": "PO-26-4029",
+    "proveedor": "Limpiezas Manzanares S.L.",
+    "cif": "B66666663",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Tóner láser negro",
+        "cantidad": 5,
+        "precio_unitario": 64.0
+      },
+      {
+        "descripcion": "Cinta embalar 48 mm",
+        "cantidad": 40,
+        "precio_unitario": 1.9
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "recibido": {
+      "Tóner láser negro": 5,
+      "Cinta embalar 48 mm": 40,
+      "Filtro aceite HF-35": 40
+    }
+  },
+  {
+    "pedido": "PO-26-4030",
+    "proveedor": "Suministros Industriales Tajo S.L.",
+    "cif": "B11111118",
+    "estado": "abierto",
+    "lineas": [
+      {
+        "descripcion": "Cable 2,5 mm² (rollo 100 m)",
+        "cantidad": 5,
+        "precio_unitario": 58.0
+      },
+      {
+        "descripcion": "Filtro aceite HF-35",
+        "cantidad": 40,
+        "precio_unitario": 17.3
+      }
+    ],
+    "recibido": {
+      "Cable 2,5 mm² (rollo 100 m)": 2,
+      "Filtro aceite HF-35": 40
+    }
+  }
+]
